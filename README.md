@@ -16,14 +16,3 @@ This project solves the **Steel Defect Classification** task using the UCI Steel
    - **Random Forest:** Tuned `n_estimators`, `max_depth`, and `class_weight`.
    - Handled severe class imbalance using `class_weight='balanced'` and evaluated with Macro F1.
 5. **Selection & Final Evaluation:** Random Forest achieved the best validation Macro F1 (0.8242 vs 0.7671 for Decision Tree), was refit on train+validation, and evaluated once on the test set (Accuracy 0.798, Macro F1 0.831).
-
-## Repository Contents
-- `Steel_plate_defect.ipynb` — Jupyter notebook with full code, outputs, plots, and written answers to Q1, Q2, and Q3 in order.
-- `README.md` — Project overview and run instructions.
-- `requirements.txt` — Required Python libraries.
-
-## Setup Instructions
-1. Clone the repository:
-   ```bash
-   git clone <your-repo-url>
-   cd <your-repo-folder>
